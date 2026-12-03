@@ -152,6 +152,7 @@ Machine learning can be applied to secure web applications, databases, ERP syste
 - [CVE-LMTune](https://github.com/terranovafr/CVE-LMTune) - A unified framework for fine-tuning, evaluation, and live inference of language models for automated vulnerability classification based on MITRE taxonomies ([paper](https://hal.science/hal-05500820))
 - [garak](https://github.com/NVIDIA/garak) - NVIDIA  LLM vulnerability scanner.
 - [promptfoo](https://github.com/promptfoo/promptfoo) - Open-source LLM red teaming and vulnerability scanner. 100+ attack types, 250k+ users.
+- [morse-redteam](https://github.com/askmorse/morse-redteam) - Open-source CLI that red-teams an AI agent by what it does with its tools: attacks written for the agent's prompt, tools and rules, tool calls recorded but never executed, SARIF output and CI exit codes.
 
 ### User Behavior Analysis
 User behavior analysis involves detecting anomalies in user actions, which is often an unsupervised learning problem.

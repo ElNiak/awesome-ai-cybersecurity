@@ -329,6 +329,7 @@ IDS/IPS systems detect and prevent malicious network activities using machine le
 - [Sentence Embedding Leaks More Information than You Expect - Generative Embedding Inversion Attack to Recover the Whole Sentence](https://arxiv.org/pdf/2305.03010.pdf) - Discusses embedding inversion attacks on sentence embeddings.
 - [Text Embeddings Reveal (Almost) As Much As Text](https://arxiv.org/pdf/2310.06816.pdf) - Explores the information leakage of text embeddings.
 - [Vec2Face - Unveil Human Faces from Their Blackbox Features in Face Recognition](https://arxiv.org/pdf/2003.06958.pdf) - Discusses the reconstruction of human faces from face recognition features.
+- [Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents](https://arxiv.org/abs/2612.07857) - Shows self-evolving agents' learned procedures and memory notes act as ambient authority across authorization contexts, multiplying policy-denied releases 1.7–3.2× over six learning generations with no attacker; binding learned artifacts to policy keys (role, purpose, consent) confines the drift.
 - [Realistic Face Reconstruction from Deep Embeddings](https://openreview.net/pdf?id=-WsBmzWwPee) - Explores face reconstruction from deep embeddings.
 
 #### Injection

@@ -110,6 +110,7 @@ Additionally, AI applications can be divided by technical layers:
 - [Azure Security Center](https://azure.microsoft.com/en-us/services/security-center/) - Comprehensive security management system for cloud environments. AI and machine learning are used to identify threats and vulnerabilities in real-time.
 - [OneCLI](https://github.com/onecli/onecli) - Open-source credential vault for AI agents. Rust HTTP gateway intercepts agent requests and injects API credentials transparently, preventing key exfiltration via prompt injection.
 - [Xquik](https://github.com/Xquik-dev/x-twitter-scraper) - Independent X (Twitter) data API for search, follower export, monitors, and MCP.
+- [ruggedx](https://ruggedx.si) - AI security for industrial and critical-infrastructure sites, with free browser tools: a [prompt-injection and jailbreak check](https://ruggedx.si/prompt-check.html), a [model-file scanner](https://ruggedx.si/model-scanner.html) and an [MCP server check](https://ruggedx.si/mcp-triage.html).
 
 ### Network Protection
 Machine learning in network security focuses on Network Traffic Analytics (NTA) to analyze traffic and detect anomalies and attacks.

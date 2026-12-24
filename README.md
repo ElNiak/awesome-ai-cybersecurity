@@ -244,6 +244,7 @@ IDS/IPS systems detect and prevent malicious network activities using machine le
 - [SyMPC](https://github.com/OpenMined/SyMPC) - A secure multiparty computation library.
 - [PyVertical](https://github.com/OpenMined/PyVertical) - Privacy-preserving vertical federated learning.
 - [Cloaked AI](https://ironcorelabs.com/products/cloaked-ai/) - Open source property-preserving encryption for vector embeddings.
+- [Sophon MCP](https://github.com/Sophon-LLC/sophon-mcp) - Zero-dependency MIT local MCP server (`npx -y @sophon-llc/sophon-mcp`) and Agent Skill (`skills/pdf-redaction-audit/SKILL.md`) for auditing PDF files offline (`audit_pdf_bytes_locally`) to catch unstripped text under black-box overlays, uncompressed metadata, and incremental-save history before documents enter an AI agent context or RAG pipeline.
 
 ## Theoretical Resources
 

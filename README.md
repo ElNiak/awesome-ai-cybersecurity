@@ -159,6 +159,7 @@ Additionally, AI applications can be divided by technical layers:
 - [OneCLI](https://github.com/onecli/onecli) - Open-source credential vault for AI agents. Rust HTTP gateway intercepts agent requests and injects API credentials transparently, preventing key exfiltration via prompt injection.
 - [Speakeasy control plane](https://github.com/speakeasy-api/gram) - MCP gateway for controlling agent access to tools through identity-based permissions, per-action security policies, and audit logs.
 - [Xquik](https://github.com/Xquik-dev/x-twitter-scraper) - Independent X (Twitter) data API for search, follower export, monitors, and MCP.
+- [ruggedx](https://ruggedx.si) - AI security for industrial and critical-infrastructure sites, with free browser tools: a [prompt-injection and jailbreak check](https://ruggedx.si/prompt-check.html), a [model-file scanner](https://ruggedx.si/model-scanner.html) and an [MCP server check](https://ruggedx.si/mcp-triage.html).
 
 ### Network Protection
 

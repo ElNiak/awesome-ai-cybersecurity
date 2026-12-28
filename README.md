@@ -229,9 +229,9 @@ IDS/IPS systems detect and prevent malicious network activities using machine le
 
 ### Defensive Tools and Frameworks
 #### Safety and Prevention
-- [HOL Guard](https://github.com/hashgraph-online/hol-guard) - Open-source runtime security for supported AI coding agents, enforcing local approval or blocking policies for risky tool actions before execution.
 - [Guardrail.ai](https://shreyar.github.io/guardrails/) - A Python package to add structure, type, and quality guarantees to the outputs of large language models (LLMs).
 - [jes](https://github.com/everafterlabs/jes) - Guardrails for AI agents that check prompts, retrieved content, tool calls and responses for prompt injection and jailbreaks using decision models such as Jev, and redact secrets and PII locally.
+- [HOL Guard](https://github.com/hashgraph-online/hol-guard) - Open-source runtime security for supported AI coding agents, enforcing local approval or blocking policies for risky tool actions before execution.
 
 #### Detection Tools
 - [CircleGuardBench](https://github.com/whitecircle-ai/circle-guard-bench) - A full-fledged benchmark for evaluating protection capabilities of AI models.
@@ -337,8 +337,8 @@ IDS/IPS systems detect and prevent malicious network activities using machine le
 - [Sentence Embedding Leaks More Information than You Expect - Generative Embedding Inversion Attack to Recover the Whole Sentence](https://arxiv.org/pdf/2305.03010.pdf) - Discusses embedding inversion attacks on sentence embeddings.
 - [Text Embeddings Reveal (Almost) As Much As Text](https://arxiv.org/pdf/2310.06816.pdf) - Explores the information leakage of text embeddings.
 - [Vec2Face - Unveil Human Faces from Their Blackbox Features in Face Recognition](https://arxiv.org/pdf/2003.06958.pdf) - Discusses the reconstruction of human faces from face recognition features.
-- [Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents](https://arxiv.org/abs/2612.07857) - Shows self-evolving agents' learned procedures and memory notes act as ambient authority across authorization contexts, multiplying policy-denied releases 1.7–3.2× over six learning generations with no attacker; binding learned artifacts to policy keys (role, purpose, consent) confines the drift.
 - [Realistic Face Reconstruction from Deep Embeddings](https://openreview.net/pdf?id=-WsBmzWwPee) - Explores face reconstruction from deep embeddings.
+- [Learned Behavior as Ambient Authority - Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents](https://arxiv.org/abs/2612.07857) - Shows that procedures and memory notes learned in one authorization context can leak data in others, and confines them with policy keys.
 
 #### Injection
 - [DeepPayload - Black-box Backdoor Attack on Deep Learning Models through Neural Payload Injection](https://arxiv.org/abs/2101.06896) - Discusses backdoor attacks on deep learning models through neural payload injection.

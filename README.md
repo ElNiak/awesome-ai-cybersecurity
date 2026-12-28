@@ -130,6 +130,7 @@ Additionally, AI applications can be divided by technical layers:
 - [Machine learning approaches to IoT security - A systematic literature review](https://www.sciencedirect.com/science/article/pii/S2542660521000093)
 - [AI infosec - first strikes, zero-day markets, hardware supply chains, adoption barriers](https://www.lesswrong.com/posts/kvk2ZorXui4YB4zvc/ai-infosec-first-strikes-zero-day-markets-hardware-supply)
 - [AI Safety in a World of Vulnerable Machine Learning Systems](https://www.lesswrong.com/posts/ncsxcf8CkDveXBCrA/ai-safety-in-a-world-of-vulnerable-machine-learning-systems-1)
+- [Warden Lab Notes](https://github.com/oumuamuawarden/warden-lab-notes) - Illustrated walkthrough of a defensive honeypot evaluation with AI pentesting agents, including a redacted replay and aggregate data.
 
 #### Certifications
 

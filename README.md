@@ -85,18 +85,21 @@ Additionally, AI applications can be divided by technical layers:
 - [Scammer-List](https://scammerlist.vercel.app/) - A free open source AI based Scam and Spam Finder with a free API.
 
 ### Vulnerability Discovery and Patching
+
 - [Buttercup](https://github.com/trailofbits/buttercup) - A cyber reasoning system built by Trail of Bits for the DARPA AI Cyber Challenge that finds vulnerabilities in open-source code with AI-assisted fuzzing and generates patches.
 - [OSS-CRS](https://github.com/ossf/oss-crs) - An orchestration framework for building, running and combining LLM-based systems that autonomously find and fix bugs in OSS-Fuzz compatible projects.
 - [Claude Code Security Review](https://github.com/anthropics/claude-code-security-review) - A GitHub Action that uses Claude to analyze pull request changes for security vulnerabilities and comment on its findings.
 - [Codex Security](https://github.com/openai/codex-security) - An application security harness from OpenAI for finding, validating and fixing vulnerabilities, with a CLI and a TypeScript SDK.
 
 ### Reverse Engineering and Malware Analysis
+
 - [IDA Pro MCP](https://github.com/mrexodia/ida-pro-mcp) - An MCP server that connects language models to IDA Pro for reverse engineering. Its author now recommends the [official Hex-Rays server](https://github.com/HexRaysSA/ida-mcp).
 - [GhidraMCP](https://github.com/LaurieWired/GhidraMCP) - An MCP server and Ghidra plugin that let language models decompile binaries, rename methods and data, and list code structure.
 - [LLM4Decompile](https://github.com/albertan017/LLM4Decompile) - Open-source language models that decompile Linux x86_64 binaries into C source code or refine pseudo-code produced by Ghidra.
 - [Magika](https://github.com/google/magika) - A deep learning file type detection tool from Google that identifies content in milliseconds on a single CPU.
 
 ### Security Operations and Threat Intelligence
+
 - [Tracecat](https://github.com/TracecatHQ/tracecat) - An open-source security automation platform for building AI agents and workflows for cyber defense.
 - [Google Security MCP Servers](https://github.com/google/mcp-security) - MCP servers that give AI clients access to Google Security Operations, Google Threat Intelligence and Security Command Center.
 - [AttackGen](https://github.com/mrwadams/attackgen) - A tool that generates tailored incident response scenarios using language models with the MITRE ATT&CK and ATLAS frameworks.
@@ -280,12 +283,14 @@ IDS/IPS systems detect and prevent malicious network activities using machine le
 - [Cloaked AI](https://ironcorelabs.com/products/cloaked-ai/) - Open source property-preserving encryption for vector embeddings.
 
 #### Agent and MCP Security
+
 - [Snyk Agent Scan](https://github.com/snyk/agent-scan) - A scanner that discovers agents, MCP servers and skills on a machine and checks them for prompt injections and vulnerabilities.
 - [MCP Scanner](https://github.com/cisco-ai-defense/mcp-scanner) - A Python tool from Cisco that detects malicious MCP servers and tools with YARA rules, LLM-based analysis and the Cisco AI Defense API.
 - [SkillSpector](https://github.com/NVIDIA/SkillSpector) - A scanner from NVIDIA that detects vulnerabilities and malicious patterns in AI agent skills before installation.
 - [AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) - A red teaming platform from Tencent that scans agents, skills, MCP servers and AI infrastructure, and evaluates LLM jailbreaks.
 
 ### Benchmarks and Datasets
+
 - [AgentDojo](https://github.com/ethz-spylab/agentdojo) - A dynamic environment to evaluate prompt injection attacks and defenses for LLM agents.
 - [HarmBench](https://github.com/centerforaisafety/HarmBench) - A standardized framework for evaluating automated red teaming methods and LLM defenses.
 - [Cybench](https://github.com/andyzorigin/cybench) - A framework for evaluating the cybersecurity capabilities and risks of language model agents on 40 tasks from Capture the Flag competitions.
@@ -295,6 +300,7 @@ IDS/IPS systems detect and prevent malicious network activities using machine le
 ## Theoretical Resources
 
 ### Labs and CTFs
+
 - [Web LLM Attacks](https://portswigger.net/web-security/llm-attacks) - A PortSwigger Web Security Academy topic on attacking web applications that integrate language models.
 - [AI Red Teaming Playground Labs](https://github.com/microsoft/AI-Red-Teaming-Playground-Labs) - Challenges from a Microsoft course that teach security professionals to systematically red team AI systems.
 - [Damn Vulnerable Model Context Protocol](https://github.com/harishsg993010/damn-vulnerable-MCP-server) - A deliberately vulnerable MCP implementation with challenges of increasing difficulty.

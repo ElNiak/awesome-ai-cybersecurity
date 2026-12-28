@@ -237,6 +237,7 @@ IDS/IPS systems detect and prevent malicious network activities using machine le
 - [langkit](https://github.com/whylabs/langkit) - A toolkit for monitoring language models and detecting attacks.
 - [StringSifter](https://github.com/fireeye/stringsifter) - A tool that ranks strings based on their relevance for malware analysis.
 - [Ironheights](https://github.com/Frank-Masciopinto/ironheights) - A static scanner that detects prompt injection, credential reads and persistence in AI agent skills before install.
+- [Limnex UIE](https://github.com/youssefismail-dev/limnex-uie) - Character-level transformer, trained from scratch, that generates benign and phishing-style URLs as synthetic data for training and testing URL phishing detectors.
 
 #### Privacy and Confidentiality
 - [Python Differential Privacy Library](https://github.com/OpenMined/PyDP) - A library for implementing differential privacy.

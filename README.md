@@ -159,6 +159,7 @@ Additionally, AI applications can be divided by technical layers:
 - [OneCLI](https://github.com/onecli/onecli) - Open-source credential vault for AI agents. Rust HTTP gateway intercepts agent requests and injects API credentials transparently, preventing key exfiltration via prompt injection.
 - [Speakeasy control plane](https://github.com/speakeasy-api/gram) - MCP gateway for controlling agent access to tools through identity-based permissions, per-action security policies, and audit logs.
 - [Xquik](https://github.com/Xquik-dev/x-twitter-scraper) - Independent X (Twitter) data API for search, follower export, monitors, and MCP.
+- [VibeShield](https://vibe-checker.appwrite.network/) - Free zero-login passive 116-check security scanner for AI-built SaaS apps (52 JS secret rules, 10 Observatory headers, Supabase/Firebase probes), paired with the open-source MIT [vibe-security-checklist](https://github.com/zColdWater/vibe-security-checklist).
 
 ### Network Protection
 

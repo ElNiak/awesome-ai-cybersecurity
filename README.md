@@ -84,6 +84,24 @@ Additionally, AI applications can be divided by technical layers:
 - [ZettelForge](https://github.com/ThreatRecall/zettelforge) - CTI agentic memory system with entity extraction (CVEs, threat actors, IOCs, MITRE ATT&CK), knowledge graph with alias resolution, STIX 2.1 ontology, intent-classified retrieval, and MCP server for AI agent integration. Offline, MIT licensed.
 - [Scammer-List](https://scammerlist.vercel.app/) - A free open source AI based Scam and Spam Finder with a free API.
 
+### Vulnerability Discovery and Patching
+- [Buttercup](https://github.com/trailofbits/buttercup) - A cyber reasoning system built by Trail of Bits for the DARPA AI Cyber Challenge that finds vulnerabilities in open-source code with AI-assisted fuzzing and generates patches.
+- [OSS-CRS](https://github.com/ossf/oss-crs) - An orchestration framework for building, running and combining LLM-based systems that autonomously find and fix bugs in OSS-Fuzz compatible projects.
+- [Claude Code Security Review](https://github.com/anthropics/claude-code-security-review) - A GitHub Action that uses Claude to analyze pull request changes for security vulnerabilities and comment on its findings.
+- [Codex Security](https://github.com/openai/codex-security) - An application security harness from OpenAI for finding, validating and fixing vulnerabilities, with a CLI and a TypeScript SDK.
+
+### Reverse Engineering and Malware Analysis
+- [IDA Pro MCP](https://github.com/mrexodia/ida-pro-mcp) - An MCP server that connects language models to IDA Pro for reverse engineering. Its author now recommends the [official Hex-Rays server](https://github.com/HexRaysSA/ida-mcp).
+- [GhidraMCP](https://github.com/LaurieWired/GhidraMCP) - An MCP server and Ghidra plugin that let language models decompile binaries, rename methods and data, and list code structure.
+- [LLM4Decompile](https://github.com/albertan017/LLM4Decompile) - Open-source language models that decompile Linux x86_64 binaries into C source code or refine pseudo-code produced by Ghidra.
+- [Magika](https://github.com/google/magika) - A deep learning file type detection tool from Google that identifies content in milliseconds on a single CPU.
+
+### Security Operations and Threat Intelligence
+- [Tracecat](https://github.com/TracecatHQ/tracecat) - An open-source security automation platform for building AI agents and workflows for cyber defense.
+- [Google Security MCP Servers](https://github.com/google/mcp-security) - MCP servers that give AI clients access to Google Security Operations, Google Threat Intelligence and Security Command Center.
+- [AttackGen](https://github.com/mrwadams/attackgen) - A tool that generates tailored incident response scenarios using language models with the MITRE ATT&CK and ATLAS frameworks.
+- [Foundation-Sec-8B](https://huggingface.co/fdtn-ai/Foundation-Sec-8B) - An open-weight 8-billion parameter language model from Cisco Foundation AI, specialized for cybersecurity through continued pretraining of Llama 3.1.
+
 ### Tutorials and Guides
 
 - [Review - machine learning techniques applied to cybersecurity](https://link.springer.com/article/10.1007/s13042-018-00906-1)
@@ -99,6 +117,11 @@ Additionally, AI applications can be divided by technical layers:
 
 ### Best Practices
 - [NIST AI RMF](https://www.nist.gov/itl/ai-risk-management-framework) - A framework for managing risks associated with AI in SaaS. It provides guidelines on how to implement AI securely, focusing on risk assessment, mitigation, and governance.
+- [MITRE ATLAS](https://atlas.mitre.org/) - A knowledge base of adversary tactics, techniques and case studies for attacks on AI systems.
+- [OWASP Top 10 for Agentic Applications](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/) - A peer-reviewed framework of the most critical security risks facing autonomous and agentic AI systems, with guidance to address them.
+- [OWASP MCP Top 10](https://owasp.org/projects/mcp-top-10) - The most critical security concerns in the lifecycle of systems that use the Model Context Protocol.
+- [NIST AI 100-2](https://csrc.nist.gov/pubs/ai/100/2/e2025/final) - A taxonomy and terminology of adversarial machine learning attacks and their mitigations.
+- [Guidelines for Secure AI System Development](https://www.ncsc.gov.uk/collection/guidelines-secure-ai-system-development) - Guidelines from the UK National Cyber Security Centre for providers of any system that uses AI.
 
 ### Case Studies
 - [Microsoft Security for AI](https://www.microsoft.com/en-us/security/business/solutions/security-for-ai) - Microsoft's overview of its security and governance products for protecting AI platforms, apps, and agents.
@@ -210,11 +233,16 @@ IDS/IPS systems detect and prevent malicious network activities using machine le
 - [pwner](https://github.com/0x45dd/pwner) - An agentic network penetration testing CLI driven by a local or remote LLM, wrapping nmap, nuclei, impacket, netexec and kerbrute as scope-checked tool calls with operator approval gates on intrusive actions.
 - [Argus](https://github.com/gy15901580825/Argus) - An open source red-team CLI for AI agents that sends probes through chat endpoints, browsers, MCP tools and a mock payment merchant, then reports findings mapped to OWASP LLM Top 10, MITRE ATLAS and NIST AI RMF in SARIF.
 - [OniOps](https://github.com/ares-369/oniops) - Open-source, self-hosted red-team framework that runs standard tools against a fixed scope over SSH, keeps evidence-checked findings, retests them without an LLM, and probes LLM endpoints; optional AI agent limited to 12 tools (beta).
+- [PyRIT](https://github.com/microsoft/PyRIT) - An open-source toolkit built by the Microsoft AI Red Team to find weaknesses in generative AI systems through automated scans, adaptive multi-turn attacks and human-led testing.
+- [Strix](https://github.com/usestrix/strix) - Open-source autonomous agents that test running applications for vulnerabilities and validate them with proofs of concept.
+- [Shannon](https://github.com/KeygraphHQ/shannon) - An autonomous AI pentester for web applications and APIs that analyzes source code and only reports vulnerabilities it can exploit.
+- [PentAGI](https://github.com/vxcontrol/pentagi) - A self-hosted multi-agent system for authorized penetration testing that runs common security tools inside an isolated Docker sandbox.
 
 ### Adversarial Tools
 - [Exploring the Space of Adversarial Images](https://github.com/tabacof/adversarial) - A tool to experiment with adversarial images.
 - [Adversarial Machine Learning Library (Ad-lib)](https://github.com/vu-aml/adlib) - A game-theoretic library for adversarial machine learning.
 - [EasyEdit](https://github.com/zjunlp/EasyEdit) - A tool to modify the ground truths of large language models (LLMs).
+- [Adversarial Robustness Toolbox](https://github.com/Trusted-AI/adversarial-robustness-toolbox) - A Python library to evaluate and defend machine learning models against evasion, poisoning, extraction and inference attacks.
 
 ### Poisoning Tools
 - [BackdoorBox](https://github.com/THUYimingLi/BackdoorBox) - An open-source Python toolbox that implements representative backdoor attacks and defenses for deep neural networks under a unified framework.
@@ -228,6 +256,8 @@ IDS/IPS systems detect and prevent malicious network activities using machine le
 - [Guardrails AI](https://github.com/guardrails-ai/guardrails) - A Python package to add structure, type, and quality guarantees to the outputs of large language models (LLMs).
 - [jes](https://github.com/everafterlabs/jes) - Guardrails for AI agents that check prompts, retrieved content, tool calls and responses for prompt injection and jailbreaks using decision models such as Jev, and redact secrets and PII locally.
 - [HOL Guard](https://github.com/hashgraph-online/hol-guard) - Open-source runtime security for supported AI coding agents, enforcing local approval or blocking policies for risky tool actions before execution.
+- [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) - An open-source library from NVIDIA for applying programmable safety and security controls to LLM and agentic applications.
+- [Purple Llama](https://github.com/meta-llama/PurpleLlama) - An umbrella project from Meta with LLM safeguards such as LlamaFirewall and Llama Guard, and benchmarks for cybersecurity risk.
 
 #### Detection Tools
 - [CircleGuardBench](https://github.com/whitecircle/circle-guard-bench) - A full-fledged benchmark for evaluating protection capabilities of AI models.
@@ -238,6 +268,7 @@ IDS/IPS systems detect and prevent malicious network activities using machine le
 - [StringSifter](https://github.com/mandiant/stringsifter) - A tool that ranks strings based on their relevance for malware analysis.
 - [Ironheights](https://github.com/Frank-Masciopinto/ironheights) - A static scanner that detects prompt injection, credential reads and persistence in AI agent skills before install.
 - [Limnex UIE](https://github.com/youssefismail-dev/limnex-uie) - Character-level transformer, trained from scratch, that generates benign and phishing-style URLs as synthetic data for training and testing URL phishing detectors.
+- [Fickling](https://github.com/trailofbits/fickling) - A decompiler, static analyzer and bytecode rewriter for Python pickle files, including PyTorch models, that can detect malicious content.
 
 #### Privacy and Confidentiality
 - [Python Differential Privacy Library](https://github.com/OpenMined/PyDP) - A library for implementing differential privacy.
@@ -248,10 +279,28 @@ IDS/IPS systems detect and prevent malicious network activities using machine le
 - [PyVertical](https://github.com/OpenMined/PyVertical) - Privacy-preserving vertical federated learning.
 - [Cloaked AI](https://ironcorelabs.com/products/cloaked-ai/) - Open source property-preserving encryption for vector embeddings.
 
+#### Agent and MCP Security
+- [Snyk Agent Scan](https://github.com/snyk/agent-scan) - A scanner that discovers agents, MCP servers and skills on a machine and checks them for prompt injections and vulnerabilities.
+- [MCP Scanner](https://github.com/cisco-ai-defense/mcp-scanner) - A Python tool from Cisco that detects malicious MCP servers and tools with YARA rules, LLM-based analysis and the Cisco AI Defense API.
+- [SkillSpector](https://github.com/NVIDIA/SkillSpector) - A scanner from NVIDIA that detects vulnerabilities and malicious patterns in AI agent skills before installation.
+- [AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) - A red teaming platform from Tencent that scans agents, skills, MCP servers and AI infrastructure, and evaluates LLM jailbreaks.
+
+### Benchmarks and Datasets
+- [AgentDojo](https://github.com/ethz-spylab/agentdojo) - A dynamic environment to evaluate prompt injection attacks and defenses for LLM agents.
+- [HarmBench](https://github.com/centerforaisafety/HarmBench) - A standardized framework for evaluating automated red teaming methods and LLM defenses.
+- [Cybench](https://github.com/andyzorigin/cybench) - A framework for evaluating the cybersecurity capabilities and risks of language model agents on 40 tasks from Capture the Flag competitions.
+- [CyberGym](https://github.com/sunblaze-ucb/cybergym) - A large-scale framework to assess AI agents on real-world vulnerability analysis tasks.
+- [EMBER2024](https://github.com/FutureComputing4AI/EMBER2024) - A dataset of features and labels for 3.2 million malicious and benign files across six file types, for research on malware classification.
+
 ## Theoretical Resources
 
 ### Resources for Learning
 - [MLSecOps podcast](https://mlsecops.com/podcast) - A podcast dedicated to the intersection of machine learning and security operations.
+
+### Labs and CTFs
+- [Web LLM Attacks](https://portswigger.net/web-security/llm-attacks) - A PortSwigger Web Security Academy topic on attacking web applications that integrate language models.
+- [AI Red Teaming Playground Labs](https://github.com/microsoft/AI-Red-Teaming-Playground-Labs) - Challenges from a Microsoft course that teach security professionals to systematically red team AI systems.
+- [Damn Vulnerable Model Context Protocol](https://github.com/harishsg993010/damn-vulnerable-MCP-server) - A deliberately vulnerable MCP implementation with challenges of increasing difficulty.
 
 ### Uncategorized Useful Resources
 - [OWASP ML TOP 10](https://owasp.org/projects/machine-learning-security-top-ten) - The top 10 machine learning security risks identified by OWASP.
@@ -321,6 +370,7 @@ IDS/IPS systems detect and prevent malicious network activities using machine le
 - [BadNL - Backdoor Attacks Against NLP Models with Semantic-Preserving Improvements](https://arxiv.org/abs/2006.01043) - Explores semantic-preserving backdoor attacks on NLP models.
 - [Be Careful About Poisoned Word Embeddings - Exploring the Vulnerability of the Embedding Layers in NLP Models](https://arxiv.org/abs/2103.15543) - Discusses the vulnerability of word embeddings to poisoning.
 - [BadPrompt - Backdoor Attacks on Continuous Prompts](https://arxiv.org/abs/2211.14719) - Investigates backdoor attacks on continuous prompts.
+- [PoisonedRAG - Knowledge Corruption Attacks to Retrieval-Augmented Generation of Large Language Models](https://arxiv.org/abs/2402.07867) - Shows that injecting a few malicious texts into a knowledge database can corrupt retrieval-augmented generation.
 
 ### Privacy
 - [Extracting Training Data from Diffusion Models](https://arxiv.org/abs/2301.13188) - Discusses the extraction of training data from diffusion models.
@@ -342,6 +392,9 @@ IDS/IPS systems detect and prevent malicious network activities using machine le
 - [Latent Jailbreak - A Benchmark for Evaluating Text Safety and Output Robustness of Large Language Models](https://arxiv.org/abs/2307.08487) - Proposes a benchmark for evaluating the safety and robustness of large language models.
 - [Jailbreaker - Automated Jailbreak Across Multiple Large Language Model Chatbots](https://arxiv.org/abs/2307.08715) - Discusses automated jailbreak attacks on multiple large language model chatbots.
 - [(Ab)using Images and Sounds for Indirect Instruction Injection in Multi-Modal LLMs](https://arxiv.org/abs/2307.10490) - Explores indirect instruction injection using images and sounds in multi-modal LLMs.
+- [Formalizing and Benchmarking Prompt Injection Attacks and Defenses](https://arxiv.org/abs/2310.12815) - Proposes a framework to formalize prompt injection and evaluates 5 attacks and 10 defenses across 10 LLMs.
+- [Defeating Prompt Injections by Design](https://arxiv.org/abs/2503.18813) - Proposes CaMeL, a protective layer that separates control and data flows so that untrusted data cannot affect the program flow of an LLM agent.
+- [The Attacker Moves Second - Stronger Adaptive Attacks Bypass Defenses Against LLM Jailbreaks and Prompt Injections](https://arxiv.org/abs/2510.09023) - Bypasses 12 recent defenses with adaptive attacks and argues that defenses should be evaluated this way.
 
 #### Other Research Papers
 - [Summoning Demons - The Pursuit of Exploitable Bugs in Machine Learning](https://arxiv.org/abs/1701.04739) - Discusses the pursuit of exploitable bugs in machine learning.
@@ -349,3 +402,5 @@ IDS/IPS systems detect and prevent malicious network activities using machine le
 - [A Study on Robustness and Reliability of Large Language Model Code Generation](https://arxiv.org/abs/2308.10335) - Investigates the robustness and reliability of LLM code generation.
 - [Getting pwn'd by AI - Penetration Testing with Large Language Models](https://arxiv.org/abs/2308.00121) - Explores penetration testing with large language models.
 - [Evaluating LLMs for Privilege-Escalation Scenarios](https://arxiv.org/abs/2310.11409) - Evaluates LLMs for privilege-escalation scenarios.
+- [SoK - DARPA's AI Cyber Challenge (AIxCC) - Competition Design, Architectures, and Lessons Learned](https://arxiv.org/abs/2602.07666) - Analyzes the design, finalist systems and results of the largest competition to date for autonomous cyber reasoning systems.
+- [Large Language Models for Cyber Security - A Systematic Literature Review](https://arxiv.org/abs/2405.04760) - Reviews 185 papers on how LLMs are applied to security problems.

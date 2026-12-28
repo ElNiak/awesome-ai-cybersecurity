@@ -60,7 +60,7 @@ Additionally, AI applications can be divided by technical layers:
 - [Security Anomaly ML](https://github.com/ibondarenko1/security-anomaly-ml) - Open-source ML network-flow detector that converts CICFlowMeter-compatible traffic into deterministic analyst-facing security incidents. Ships with a frozen temporally validated model, CLI, Docker, and reproducible real-model CI.
 
 #### Endpoint
-- [Sophos Intercept X](https://www.sophos.com/en-us/products/intercept-x.aspx) - Advanced endpoint protection combining traditional signature-based detection with AI-powered behavioral analysis to detect and prevent malware and ransomware attacks.
+- [Sophos Endpoint](https://www.sophos.com/en-us/products/endpoint-security) - Advanced endpoint protection combining traditional signature-based detection with AI-powered behavioral analysis to detect and prevent malware and ransomware attacks.
 - [MARK](https://gitlab.cylab.be/cylab/mark) - The multi-agent ranking framework (MARK) aims to provide all the building blocks required to build large-scale detection and ranking systems. It includes distributed storage suited for BigData applications, a web-based visualization and management interface, a distributed execution framework for detection algorithms, and an easy-to-configure triggering mechanism. This allows data scientists to focus on developing effective detection algorithms.
 
 ### Response
@@ -202,7 +202,7 @@ Process behavior monitoring involves detecting anomalies in business processes t
 IDS/IPS systems detect and prevent malicious network activities using machine learning to reduce false positives and improve accuracy.
 
 **Research Papers:**
-- [Next-Generation Intrusion Detection Systems](https://www.sciencedirect.com/science/article/abs/pii/S1574013716300153) - Discusses advancements in intrusion detection systems.
+- [Understanding the Adversary - A Survey of Adversarial Machine Learning in Network Intrusion Detection](https://doi.org/10.1016/j.cosrev.2026.100995) - Surveys adversarial machine learning in network intrusion detection.
 
 ### Books & Survey Papers
 #### Books
@@ -293,9 +293,6 @@ IDS/IPS systems detect and prevent malicious network activities using machine le
 - [EMBER2024](https://github.com/FutureComputing4AI/EMBER2024) - A dataset of features and labels for 3.2 million malicious and benign files across six file types, for research on malware classification.
 
 ## Theoretical Resources
-
-### Resources for Learning
-- [MLSecOps podcast](https://mlsecops.com/podcast) - A podcast dedicated to the intersection of machine learning and security operations.
 
 ### Labs and CTFs
 - [Web LLM Attacks](https://portswigger.net/web-security/llm-attacks) - A PortSwigger Web Security Academy topic on attacking web applications that integrate language models.

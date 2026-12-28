@@ -398,6 +398,7 @@ IDS/IPS systems detect and prevent malicious network activities using machine le
 - [Adversarial Examples Are Not Bugs, They Are Features](https://arxiv.org/abs/1905.02175) - Argues that adversarial examples are inherent features of models.
 - [Adversarial Attacks on Tables with Entity Swap](https://ceur-ws.org/Vol-3462/TADA4.pdf) - Discusses adversarial attacks on tabular data.
 - [Here Comes the AI Worm - Unleashing Zero-click Worms that Target GenAI-Powered Applications](https://arxiv.org/abs/2403.02817) - Explores zero-click worms targeting AI-powered applications.
+- [Jailbreaking LLMs' Safeguard with Universal Magic Words for Text Embedding Models](https://arxiv.org/abs/2501.18280) - Uses the bias direction of text embedding outputs to find universal suffix tokens that alter embedding similarity and bypass LLM safeguards, and introduces a training-free debiasing defense.
 
 #### Model Extraction
 

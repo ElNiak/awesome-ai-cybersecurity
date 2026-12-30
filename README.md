@@ -122,6 +122,7 @@ Additionally, AI applications can be divided by technical layers:
 - [Google Security MCP Servers](https://github.com/google/mcp-security) - MCP servers that give AI clients access to Google Security Operations, Google Threat Intelligence and Security Command Center.
 - [AttackGen](https://github.com/mrwadams/attackgen) - A tool that generates tailored incident response scenarios using language models with the MITRE ATT&CK and ATLAS frameworks.
 - [Foundation-Sec-8B](https://huggingface.co/fdtn-ai/Foundation-Sec-8B) - An open-weight 8-billion parameter language model from Cisco Foundation AI, specialized for cybersecurity through continued pretraining of Llama 3.1.
+- [Have I Been Ransomed? MCP](https://haveibeenransom.com/howmcp) - A hosted, read-only MCP server that lets AI assistants check an authorized email or domain against ransomware and breach data. Needs a paid plan (Professional or above).
 
 ### Tutorials and Guides
 

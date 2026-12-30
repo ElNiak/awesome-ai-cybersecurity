@@ -333,6 +333,7 @@ IDS/IPS systems detect and prevent malicious network activities using machine le
 - [SyMPC](https://github.com/OpenMined/SyMPC) - A secure multiparty computation library.
 - [PyVertical](https://github.com/OpenMined/PyVertical) - Privacy-preserving vertical federated learning.
 - [Cloaked AI](https://ironcorelabs.com/products/cloaked-ai/) - Open source property-preserving encryption for vector embeddings.
+- [PasteShield](https://github.com/963239327/pasteshield-secret-sanitizer) - An open-core tool for editors, browsers and coding-agent hooks that swaps API keys, tokens and connection strings for consistent placeholders before text reaches an LLM and restores them locally.
 
 #### Agent and MCP Security
 

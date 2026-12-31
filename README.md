@@ -323,6 +323,7 @@ IDS/IPS systems detect and prevent malicious network activities using machine le
 - [Ironheights](https://github.com/Frank-Masciopinto/ironheights) - A static scanner that detects prompt injection, credential reads and persistence in AI agent skills before install.
 - [Limnex UIE](https://github.com/youssefismail-dev/limnex-uie) - Character-level transformer, trained from scratch, that generates benign and phishing-style URLs as synthetic data for training and testing URL phishing detectors.
 - [Fickling](https://github.com/trailofbits/fickling) - A decompiler, static analyzer and bytecode rewriter for Python pickle files, including PyTorch models, that can detect malicious content.
+- [Velma Synthetic Voice Call Screening](https://github.com/modulate-ai/velma-synthetic-voice-call-screening) - Demo that screens Twilio call audio for AI-generated or cloned voices, using the Modulate Velma API.
 
 #### Privacy and Confidentiality
 

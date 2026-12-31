@@ -356,6 +356,7 @@ IDS/IPS systems detect and prevent malicious network activities using machine le
 - [Web LLM Attacks](https://portswigger.net/web-security/llm-attacks) - A PortSwigger Web Security Academy topic on attacking web applications that integrate language models.
 - [AI Red Teaming Playground Labs](https://github.com/microsoft/AI-Red-Teaming-Playground-Labs) - Challenges from a Microsoft course that teach security professionals to systematically red team AI systems.
 - [Damn Vulnerable Model Context Protocol](https://github.com/harishsg993010/damn-vulnerable-MCP-server) - A deliberately vulnerable MCP implementation with challenges of increasing difficulty.
+- [RansomLeak AI Security](https://ransomleak.com/catalogue/ai-security/) - Browser-based exercises on spotting, containing and fixing attacks from the OWASP Top 10 lists for LLM applications, agentic applications and MCP.
 
 ### Uncategorized Useful Resources
 

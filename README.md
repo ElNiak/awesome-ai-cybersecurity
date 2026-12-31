@@ -108,6 +108,7 @@ Additionally, AI applications can be divided by technical layers:
 - [OSS-CRS](https://github.com/ossf/oss-crs) - An orchestration framework for building, running and combining LLM-based systems that autonomously find and fix bugs in OSS-Fuzz compatible projects.
 - [Claude Code Security Review](https://github.com/anthropics/claude-code-security-review) - A GitHub Action that uses Claude to analyze pull request changes for security vulnerabilities and comment on its findings.
 - [Codex Security](https://github.com/openai/codex-security) - An application security harness from OpenAI for finding, validating and fixing vulnerabilities, with a CLI and a TypeScript SDK.
+- [Rootscan](https://rootscan.ai/how-it-works/) - AI pentest tool for websites and web apps, with a free public scan and paid pentests priced per pentest.
 
 ### Reverse Engineering and Malware Analysis
 

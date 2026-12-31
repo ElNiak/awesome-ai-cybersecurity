@@ -340,6 +340,7 @@ IDS/IPS systems detect and prevent malicious network activities using machine le
 - [MCP Scanner](https://github.com/cisco-ai-defense/mcp-scanner) - A Python tool from Cisco that detects malicious MCP servers and tools with YARA rules, LLM-based analysis and the Cisco AI Defense API.
 - [SkillSpector](https://github.com/NVIDIA/SkillSpector) - A scanner from NVIDIA that detects vulnerabilities and malicious patterns in AI agent skills before installation.
 - [AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) - A red teaming platform from Tencent that scans agents, skills, MCP servers and AI infrastructure, and evaluates LLM jailbreaks.
+- [Treecreeper](https://github.com/treecreeper-dev/check) - A client and hosted service that records changes to public agent skills and MCP servers, reviews the changes, and reports when one in use has changed. The client is MIT.
 
 ### Benchmarks and Datasets
 

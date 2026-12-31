@@ -333,6 +333,7 @@ IDS/IPS systems detect and prevent malicious network activities using machine le
 - [SyMPC](https://github.com/OpenMined/SyMPC) - A secure multiparty computation library.
 - [PyVertical](https://github.com/OpenMined/PyVertical) - Privacy-preserving vertical federated learning.
 - [Cloaked AI](https://ironcorelabs.com/products/cloaked-ai/) - Open source property-preserving encryption for vector embeddings.
+- [Velma PII Redaction Gateway](https://github.com/modulate-ai/velma-pii-redaction-gateway) - Gateway that redacts PII and PHI from live call audio and transcripts before they reach an LLM, using the Modulate Velma API.
 
 #### Agent and MCP Security
 
